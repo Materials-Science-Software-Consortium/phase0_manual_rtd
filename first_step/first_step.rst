@@ -102,7 +102,7 @@ Si 結晶（ダイヤモンド構造；2原子）の電子状態計算を行う�
   	condition = initial
         cpumax = 1 hour
   }
-  
+
   accuracy {
   	cutoff_wf = 25.0 rydberg
   	cutoff_cd = 100.0 rydberg
@@ -115,7 +115,7 @@ Si 結晶（ダイヤモンド構造；2原子）の電子状態計算を行う�
   	initial_charge_density = atomic_charge_density
   	initial_wavefunctions = atomic_orbitals
   }
-  
+
   structure {
   	unit_cell_type = primitive
   	unit_cell {
@@ -136,7 +136,7 @@ Si 結晶（ダイヤモンド構造；2原子）の電子状態計算を行う�
   		Si   14
   	}
   }
-  
+
   wavefunction_solver {
   	solvers {
   	#tag sol till_n
@@ -145,14 +145,14 @@ Si 結晶（ダイヤモンド構造；2原子）の電子状態計算を行う�
   	}
   	rmm { edelta_change_to_rmm = 1.0e-5 }
   }
-  
+
   charge_mixing {
   	mixing_methods {
   	#tag  method rmxs
   		pulay   0.40
   	}
   }
-  
+
   postprocessing {
   	dos { sw_dos = ON }
   	charge {
@@ -337,7 +337,7 @@ wavefunction_solverブロックでは、波動関数の更新方法に関する�
   	}
   	rmm { edelta_change_to_rmm = 1.0e-5 }
   }
-  
+
 
 .. table::
  :widths: auto
@@ -441,7 +441,7 @@ Postproccesingブロックでは、後処理に関するパラメータを指定
   	condition = initial
         cpumax = 1 hour
   }
-  
+
   accuracy {
   	cutoff_wf = 25.0 rydberg
   	cutoff_cd = 100.0 rydberg
@@ -454,7 +454,7 @@ Postproccesingブロックでは、後処理に関するパラメータを指定
   	initial_charge_density = atomic_charge_density
   	initial_wavefunctions = atomic_orbitals
   }
-  
+
   structure {
   	unit_cell_type = primitive
   	unit_cell {
@@ -475,7 +475,7 @@ Postproccesingブロックでは、後処理に関するパラメータを指定
   		Si   14
   	}
   }
-  
+
   wavefunction_solver {
   	solvers {
   	#tag sol till_n
@@ -484,14 +484,14 @@ Postproccesingブロックでは、後処理に関するパラメータを指定
   	}
   	rmm { edelta_change_to_rmm = 1.0e-5 }
   }
-  
+
   charge_mixing {
   	mixing_methods {
   	#tag  method rmxs
   		pulay   0.40
   	}
   }
-  
+
   postprocessing {
   	dos { sw_dos = ON }
   	charge {
@@ -532,7 +532,9 @@ Postproccesingブロックでは、後処理に関するパラメータを指定
 擬ポテンシャルファイル
 ~~~~~~~~~~~~~~~~~~~~~~
 
-擬ポテンシャルファイルは、元素ごとに用意する必要があります。例えば、水（H\ :sub:`2`\ O）の計算をする場合には、H原子とO原子の擬ポテンシャルファイルが必要になります。擬ポテンシャルファイルはポータルサイト（\ `https://azuma.nims.go.jp/ <https://azuma.nims.go.jp/cms1/downloads/software>`__\ ）からダウンロードできます。自分でポテンシャルを作成する場合には、PHASE の関連プログラム CIAO で作成できます。CIAOについてはCIAOのマニュアルを参照してください。
+擬ポテンシャルファイルは、元素ごとに用意する必要があります。例えば、水（H\ :sub:`2`\ O）の計算をする場合には、H原子とO原子の擬ポテンシャルファイルが必要になります。
+擬ポテンシャルファイルはポータルサイトからダウンロードできます。
+自分でポテンシャルを作成する場合には、PHASE の関連プログラム CIAO で作成できます。CIAOについてはCIAOのマニュアルを参照してください。
 
 擬ポテンシャルの種類（内殻の取り扱い方法）：フローズンコア型とPAW型
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -1683,7 +1685,7 @@ PHASE-Viewerを用いると、原子配置を可視化できます。
 変換後のCIFファイルをVESTA等のソフトウェアで可視化して、計算結果の確認に利用します。
 
 書式の詳細は
-:numref:`output_nfdynm_section` 
+:numref:`output_nfdynm_section`
 を参照してください。
 
 電荷密度（電荷密度ファイルnfchr.cube)
