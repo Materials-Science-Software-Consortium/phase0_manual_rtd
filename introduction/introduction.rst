@@ -348,7 +348,7 @@ PAW法                    ✔        ✔
 
 PHASE/0の入手方法
 ------------------
-PHASE/0のソースコード、サンプル、マニュアルなどは `ダウンロードサイト <https://azuma.nims.go.jp/cms1/downloads/software>`_ から無償でダウンロードすることができます。ダウンロードするにはユーザー登録が必要です。ダウンロード用のユーザーIDをお持ちでない場合は、 `登録フォーム <https://azuma.nims.go.jp/cms1/downloads/software/reg>`_ に進んでください。
+PHASE/0のソースコード、サンプル、マニュアルなどは `ダウンロードサイト <https://azuma.nims.go.jp/cms1/downloads/software>`_ から無償でダウンロードできます。
 
 PHASE/0のライセンス
 -------------------
@@ -679,8 +679,6 @@ PHASE/0を利用して成果（論文発表など）をあげた場合には、�
 
 - 共通に引用
 
-  https://azuma.nims.go.jp/
-
   Takahiro Yamasaki, Akiyoshi Kuroda, Toshihiro Kato, Jun Nara, Junichiro Koga, Tsuyoshi Uda, Kazuo Minami, and Takahisa Ohno,
   "Multi-axis Decomposition of Density Functional Program for Strong Scaling up to 82,944 Nodes on the K Computer: Compactly Folded 3D-FFT Communicators in the 6D Torus Network"
   Computer Physics Communications 244, 264-276 (2019).
@@ -741,7 +739,7 @@ CONTACT ADDRESS
 
 PHASE System Consortium
 
-E-mail: phase_system@nims.go.jp URL https://azuma.nims.go.jp
+E-mail: phase_system@nims.go.jp
 
 ..
   再配布には許可が必要

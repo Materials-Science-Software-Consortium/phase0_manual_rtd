@@ -255,6 +255,9 @@ Makefileを以下のように編集します。
      sw_mpi_fftw = on
    }
 
+（本家）FFTW (Version 3.3.11) は、機能制限により `sw_inversion = on` と組み合わせて利用することができません。
+oneAPI (MKL)には、そのような制限はありません。
+
 .. _section_install_eigenexa:
 
 EigenExaとリンクする方法（バージョン2024.01以降）
